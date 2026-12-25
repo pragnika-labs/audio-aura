@@ -35,11 +35,11 @@ The result is a Spotify-style listening history designed to resemble real user b
 The analysis notebook focuses on uncovering patterns rather than building production models.
 
 Key insights include:
-- A measurable drop in average song happiness during an emotional disruption period
+- A 44% lower average song happiness during the emotional disruption period (this period was built into the simulation, so it tests whether the analysis can detect it)
 - Time-of-day effects on listening mood
 - Repetition and concentration around specific songs during low periods
 - Identification of recurring mood-based listening personas using clustering
-- Validation of cluster structure using a simple classification model
+- A check that the clusters are clearly separated, using a simple classification model. It scores 100% because it uses the same two features that made the clusters, so this is not a measure of predictive power
 
 All analysis steps are documented directly inside the notebook with markdown explanations.
 
@@ -74,3 +74,5 @@ audio-aura/
 
 This project is intentionally personal and exploratory.  
 The behaviors modeled here are based on my own routines and are not meant to generalize to other users.
+
+The results in the notebook use the dataset saved in `data/`. Running `generate_data.py` creates a new random history and replaces that file, so the numbers will change slightly.
